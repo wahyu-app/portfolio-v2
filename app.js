@@ -7,6 +7,16 @@
  */
 const WORK_PROJECTS = Object.freeze([
   {
+    title: "Kalender Indonesia",
+    description: "A responsive Indonesian holiday calendar built with vanilla HTML, CSS, and JavaScript.",
+    technologies: ["HTML", "CSS","JS"],
+    image: "assets/images/projects/kalender-app.png",
+    imageSrcset: "assets/images/projects/kalender-app.png",
+    imageAlt: "Preview of Kalender Indonesia",
+    url: "https://calendar.wahyu.app/",
+    year: 2026,
+  },
+  {
     title: "BOQ Manager",
     description: "An enterprise application for creating BOQs, managing product and customer data, and generating professional documents.",
     technologies: ["JS", "SUPABASE","EXCELJS"],
